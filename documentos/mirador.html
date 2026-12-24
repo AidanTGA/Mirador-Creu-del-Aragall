@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escena mirador</title>
+    <script src="https://aframe.io/releases/1.8.0/aframe.min.js"></script>
+    <script src="functions.js" defer></script>
+    <script src="info.js" defer></script>
+</head>
+
+<body>
+    <a-scene>
+
+        <a-entity cursor="rayOrigin: mouse" raycaster="objects: #cerrar, #montserrat, #collcardus,
+            #collserola, #mediterraneo, #llobregat, #martorell,
+            #olesa, #terrassa, #sabadell, #stcugat, #svh,
+            #lh, #prat, #sab, #corbera">
+        </a-entity>
+
+        <a-assets>
+            <img id="sky" src="assets/panoramica.png">
+
+            <a-asset-item id="montana-obj" src="assets/mountain.obj">
+            </a-asset-item>
+            <a-asset-item id="montana-mtl" src="assets/mountain.mtl">
+            </a-asset-item>
+
+            <a-asset-item id="agua-obj" src="assets/water.obj">
+            </a-asset-item>
+            <a-asset-item id="agua-mtl" src="assets/water.mtl">
+            </a-asset-item>
+
+            <a-asset-item id="city-obj" src="assets/city.obj">
+            </a-asset-item>
+            <a-asset-item id="city-mtl" src="assets/city.mtl">
+            </a-asset-item>
+        </a-assets>
+
+        <a-sky id="image-360" radius="150" src="#sky" segments-width="128" segments-height="64">
+        </a-sky>
+
+        <a-obj-model id="montserrat" src="#montana-obj" mtl="#montana-mtl" position="-20 3.8 -45" scale="1.3 1.3 1.3"
+            animation="
+         property: position;
+         to: -20 3.5 -45;
+         dur: 1575;
+         easing: linear;
+         dir: alternate;
+         loop: true">
+        </a-obj-model>
+
+        <a-obj-model id="collcardus" src="#montana-obj" mtl="#montana-mtl" position="16 3 -45" scale="1 1 1" animation="
+         property: position;
+         to: 16 3.3 -45;
+         dur: 1575;
+         easing: linear;
+         dir: alternate;
+         loop: true">
+        </a-obj-model>
+
+        <a-obj-model id="collserola" src="#montana-obj" mtl="#montana-mtl" position="75 1.8 10" scale="2 2 2" animation="
+         property: position;
+         to: 75 2.3 10;
+         dur: 1575;
+         easing: linear;
+         dir: alternate;
+         loop: true">
+        </a-obj-model>
+
+        <a-obj-model id="mediterraneo" src="#agua-obj" mtl="#agua-mtl" position="95 2.8 55" scale="0.5 0.5 0.5"
+            rotation="0 45 0" animation="
+         property: position;
+         to: 95 4 55;
+         dur: 1575;
+         easing: linear;
+         dir: alternate;
+         loop: true">
+        </a-obj-model>
+
+        <a-obj-model id="llobregat" src="#agua-obj" mtl="#agua-mtl" position="18 0 -45" scale="0.3 0.3 0.3"
+            rotation="0 30 0" animation="
+         property: position;
+         to: 18 0.3 -45;
+         dur: 1575;
+         easing: linear;
+         dir: alternate;
+         loop: true">
+        </a-obj-model>
+
+        <a-obj-model id="martorell" src="#city-obj" mtl="#city-mtl" position="2 -1 -45" scale="1 01 1" animation="
+        property: position;
+        to:2 -0.6 -45;
+        dur: 1575;
+        easing: linear;
+        dir: alternate;
+        loop: true">
+        </a-obj-model>
+
+        <a-obj-model id="olesa" src="#city-obj" mtl="#city-mtl" position="-10 1.6 -100" scale="1.5 1.5 1.5" animation="
+        property: position;
+        to:-10 1 -100;
+        dur: 1575;
+        easing: linear;
+        dir: alternate;
+        loop: true">
+        </a-obj-model>
+
+        <a-obj-model id="terrassa" src="#city-obj" mtl="#city-mtl" position="65 2.5 -100" scale="1.3 1.3 1.3"
+            rotation="0 -45 0" animation="
+        property: position;
+        to:65 3 -100;
+        dur: 1575;
+        easing: linear;
+        dir: alternate;
+        loop: true">
+        </a-obj-model>
+
+        <a-obj-model id="sabadell" src="#city-obj" mtl="#city-mtl" position="55 1.5 -30" scale="0.6 0.6 0.6"
+            rotation="0 -45 0" animation="
+        property: position;
+        to:55 1.8 -30;
+        dur: 1575;
+        easing: linear;
+        dir: alternate;
+        loop: true">
+        </a-obj-model>
+
+        <a-obj-model id="stcugat" src="#city-obj" mtl="#city-mtl" position="57 1.3 -18" scale="0.8 0.8 0.8"
+            rotation="0 25 0" animation="
+        property: position;
+        to:57 1.8 -18;
+        dur: 1575;
+        easing: linear;
+        dir: alternate;
+        loop: true">
+        </a-obj-model>
+
+        <a-obj-model id="svh" src="#city-obj" mtl="#city-mtl" position="38 -1 -33" scale="1 1 1" rotation="0 -45 0"
+            animation="
+        property: position;
+        to:38 -0.6 -33;
+        dur: 1575;
+        easing: linear;
+        dir: alternate;
+        loop: true">
+        </a-obj-model>
+
+        <a-obj-model id="lh" src="#city-obj" mtl="#city-mtl" position="95 1 35" scale="1.2 1.2 1.2" rotation="0 0 0"
+            animation="
+        property: position;
+        to:95 1.3 35;
+        dur: 1575;
+        easing: linear;
+        dir: alternate;
+        loop: true">
+        </a-obj-model>
+
+        <a-obj-model id="prat" src="#city-obj" mtl="#city-mtl" position="95 1 65" scale="1.2 1.2 1.2" rotation="0 -10 0"
+            animation="
+        property: position;
+        to:95 1.3 65;
+        dur: 1575;
+        easing: linear;
+        dir: alternate;
+        loop: true">
+        </a-obj-model>
+        <a-obj-model id="sab" src="#city-obj" mtl="#city-mtl" position="28 0 13" scale="0.5 0.5 0.5" rotation="0 -10 0"
+            animation="
+        property: position;
+        to:28 0.3 13;
+        dur: 1575;
+        easing: linear;
+        dir: alternate;
+        loop: true">
+        </a-obj-model>
+        <a-obj-model id="corbera" src="#city-obj" mtl="#city-mtl" position="6 1 10" scale="0.5 0.5 0.5"
+            rotation="0 -55 0" animation="
+        property: position;
+        to:6 1.5 10;
+        dur: 1575;
+        easing: linear;
+        dir: alternate;
+        loop: true">
+        </a-obj-model>
+
+        <a-camera wasd-controls-enabled="false">
+
+            <a-entity id="panel" position="2 0 -2" visible="false">
+                <a-plane width="1.8" height="2.2" material="shader: flat; color: #F5F2E9">
+                </a-plane>
+
+                <a-text id="titulo" value="Montserrat" color="#263D35" width="2.6" align="center" anchor="center"
+                    position="0 1 0.01">
+                </a-text>
+
+                <a-image id="foto" src="" width="1.7" height="0.65" position="0 0.55 0.01">
+                </a-image>
+
+                <a-text id="descripcion" value="Texto informativo sobre el lugar." color="#222222" width="1.5"
+                    wrap-count="50" anchor="left" baseline="top" align="left" position="-0.8 0.16 0.01"
+                    font="assets/Montserrat-Medium-msdf.json" font-image="assets/Montserrat-Medium.png" shader="msdf"
+                    negate="false">
+                </a-text>
+
+                <a-plane id="cerrar" width="0.15" height="0.15" color="#263D35" position="0.78 -1 0.02">
+                    <a-text value="X" align="center" color="white" width="1" position="0 0 0" class="interactivo">
+                    </a-text>
+                </a-plane>
+
+            </a-entity>
+
+        </a-camera>
+        <a-light type="ambient" color="#FFFFFF" intensity="1">
+        </a-light>
+
+        <a-light type="directional" color="#FFFFFF" intensity="1.5" position="-1 3 2">
+        </a-light>
+    </a-scene>
+</body>
+
+</html>
